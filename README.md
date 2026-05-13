@@ -19,13 +19,11 @@ source .venv/bin/activate
 uv run python scripts/orchestrator.py --port 8767         # run the demo
 ```
 
-
-
 Then open `http://127.0.0.1:8767`, pick an example ticket from the dropdown,
 click **Start Step Mode**, and walk forward one skill at a time. Each panel
 shows what data went in, what data came out, and which skill runs next.
 
-> Trouble shooting: If you can an "Address already in use" error, use the two steps below
+> Trouble shooting: If you get an "Address already in use" error, use the two steps below:
 
 ```bash
 kill $(lsof -ti :8767)
